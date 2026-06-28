@@ -83,7 +83,7 @@ foreach (var user in userService.AllUser())
 
 IPaymentMethod paymentService = paymetMethodFactoryService.GetMethod("Gcash");
 //this method returns Gcash
-paymentService.SendAsync(Guid.Parse("28394e07-d8ad-4702-b427-cfec76f1eced"), 1000);
+PaymentResult result = paymentService.SendAsync(Guid.Parse("28394e07-d8ad-4702-b427-cfec76f1eced"), 1000); 
 
 /* foldable questions:
 //#note : What if We can definitndly do :: var pay = new GCashPaymentService(users); right?
@@ -96,3 +96,27 @@ paymentService.SendAsync(Guid.Parse("28394e07-d8ad-4702-b427-cfec76f1eced"), 100
  
 */
 
+
+//#info: Example of Liskov Substitution Principle "L" & The Result Pattern
+/* #todo : Foldable Task 
+(THIS ONLY WORKS IN THE CLASS HAS CONTRACT INTERFACE, otherwise disregard)
+(WHY? normally we can return Throw new Exemption: BUT IF IT HAS CONTRACT, we always expect value return)
+
+
+
+    Task: 
+        Add a "RewardsPoints" payment method. However, rewards cannot process payments over Php 500.
+
+    Action: Naive
+        If we throw an exception (`throw new Exception("Amount too high")`) inside the concrete method,
+        we break the contract trust! The Controller calling the factory expects ALL IPaymentMethod 
+        instances to execute safely. Crashing the application thread violates Liskov (LSP).
+
+    Solution: 
+        Change the method signature to return a "Result Object" instead of `void`.
+        Instead of throwing runtime errors, we return a structural message/state back up the stack.
+        
+    Rule of Thumb:
+        - Contract/Interface Polymorphism: Return a Result Object if an expected rule fails (No Throws).
+        - Direct/Concrete Classes (No Contract): Throwing exceptions is good to catch developer implementation bugs early!
+*/
