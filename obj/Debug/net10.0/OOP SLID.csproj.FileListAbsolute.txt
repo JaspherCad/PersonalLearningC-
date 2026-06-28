@@ -1,0 +1,14 @@
+D:\OOP SLID\bin\Debug\net10.0\OOP SLID.exe
+D:\OOP SLID\bin\Debug\net10.0\OOP SLID.deps.json
+D:\OOP SLID\bin\Debug\net10.0\OOP SLID.runtimeconfig.json
+D:\OOP SLID\bin\Debug\net10.0\OOP SLID.dll
+D:\OOP SLID\bin\Debug\net10.0\OOP SLID.pdb
+D:\OOP SLID\obj\Debug\net10.0\OOP SLID.GeneratedMSBuildEditorConfig.editorconfig
+D:\OOP SLID\obj\Debug\net10.0\OOP SLID.AssemblyInfoInputs.cache
+D:\OOP SLID\obj\Debug\net10.0\OOP SLID.AssemblyInfo.cs
+D:\OOP SLID\obj\Debug\net10.0\OOP SLID.csproj.CoreCompileInputs.cache
+D:\OOP SLID\obj\Debug\net10.0\OOP SLID.dll
+D:\OOP SLID\obj\Debug\net10.0\refint\OOP SLID.dll
+D:\OOP SLID\obj\Debug\net10.0\OOP SLID.pdb
+D:\OOP SLID\obj\Debug\net10.0\OOP SLID.genruntimeconfig.cache
+D:\OOP SLID\obj\Debug\net10.0\ref\OOP SLID.dll
