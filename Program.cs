@@ -2,8 +2,7 @@
 var books = new List<Book>();
 var orders = new List<Order>();
 
-//#info: example of FACTORY PATTERN OR Polymorphism in OOP
-
+//#info: example of FACTORY PATTERN OR Polymorphism in OOP && "O" in S.O.L.I.D principle
 /* #todo : Foldable Task
     Task: 
         Generate class of payment service BUT the user should have the option between
@@ -33,21 +32,18 @@ List<IPaymentMethod> methods = new List<IPaymentMethod>() { gcashMethod, creditM
 
 
 PaymetMethodFactoryService paymetMethodFactoryService = new PaymetMethodFactoryService(methods);
-//#info: example of FACTORY PATTERN OR Polymorphism in OOP
+//perfect example of Open-Extendible "O"
 
 
 
 
 
 
-//di to service
+//#info: Example of Dependency Injection (SOLID Principle)
 /* foldable questions:
 //#note : Are we passing the reference only here? or actual object?
 //#info: Reference only! remember the Heap vs Stack of values -- Read inside you will see the answer
 
-
-
- 
 */
 
 IUserService userService = new UserService(users);
